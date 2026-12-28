@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-audit-cli"
+version = "1.0.0"
+description = "Zero-dependency CLI to audit .env drift, missing environment variables, and accidental secret leaks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aria Esmaeilzadeh", email = "79230068+ariaesm@users.noreply.github.com" }]
+
+[project.scripts]
+env-audit = "env_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
