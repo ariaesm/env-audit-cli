@@ -1,5 +1,6 @@
 # env-audit-cli
 
+hi
 [![CI](https://github.com/ariaesm/env-audit-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/ariaesm/env-audit-cli/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
